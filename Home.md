@@ -26,6 +26,44 @@ The goals of this lab were to successfully design a circuit that has the voltage
 # Test Equipment 
 - Arduino 
 # Test Results 
+Blink:
+
+![](http://i350.photobucket.com/albums/q405/kkr244/blink%20schematic_zpsipiilgyk.jpg)
+
+![](http://i350.photobucket.com/albums/q405/kkr244/blink%20code_zps0acognr5.jpg)
+
+Analog Read Serial:
+
+![](http://i350.photobucket.com/albums/q405/kkr244/analog%20read%20serial%20schematic_zpseujm9axl.jpg)
+
+Part 4:
+
+![](http://i350.photobucket.com/albums/q405/kkr244/part%204_zpsxgvdjkbg.jpg)
+
+Part 5:
+A0 to A1
+
+![](http://i350.photobucket.com/albums/q405/kkr244/part%205_zpspwmh2whc.jpg)
+
+Both A0 and A1
+
+![](http://i350.photobucket.com/albums/q405/kkr244/part%205-3_zpssick0fw0.png)
+
+Digital Read Serial:
+
+![](http://i350.photobucket.com/albums/q405/kkr244/digital%20read%20serial%20schematic_zpsvtav0hyq.jpg)
+
+Part 7:
+
+![](http://i350.photobucket.com/albums/q405/kkr244/part%207_zpswjtvww6y.jpg)
+
+Analog In, Out Serial:
+
+![](http://i350.photobucket.com/albums/q405/kkr244/analog%20in%20out%20serial%20schematic_zpsu7rrelqw.jpg)
+
+Part 8:
+
+![](http://i350.photobucket.com/albums/q405/kkr244/part%208_zpsgzfwjqzv.jpg)
 
 # Discussion 
 1. Declarations declares where the LED is connected into the Arduino board and how to control it. Setup runs once you press reset or power the board. Loop runs over and over again forever. 
@@ -40,3 +78,11 @@ INCLUDE IMAGES OF THE CODE AND MODIFIED CODE
 
 
 # Sources
+Blink Schematic:
+Arduino - Introduction, www.arduino.cc/en/Tutorial/Blink. 
+Analog Read Serial Schematic:
+Arduino - Introduction, www.arduino.cc/en/Tutorial/AnalogReadSerial. 
+Digital Read Serial Schematic:
+Arduino - Introduction, www.arduino.cc/en/Tutorial/DigitalReadSerial. 
+Analog In, Out Serial:
+Arduino - Introduction, www.arduino.cc/en/Tutorial/AnalogInOutSerial. 
