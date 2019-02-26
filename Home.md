@@ -67,13 +67,11 @@ Part 8:
 
 # Discussion 
 1. Declarations declares where the LED is connected into the Arduino board and how to control it. Setup runs once you press reset or power the board. Loop runs over and over again forever. 
-2. Blink program shows the simplest thing you can do with an Arduino; it blinks the onboard LED. Analog Read Serial shows how to read an analog input from the board by using a potentiometer. When voltage goes through a potentiometer and then goes into an analog input on the Arduino board, the resistance that is produced by the potentiometer can be measured. The connection between Arduino and the computer allows the state of the potentiometer to be monitored. Digital Read Serial shows how to monitor the state of a switch once a serial connection is made between the computer and the Arduino. Analog In Out Serial shows how to read an analog input pin and use the result to set a pulse width modulation of an output pin to dim or brighten the LED. The values are then printed on the Arduino software on the computer. 
-INCLUDE IMAGES OF THE SCHEMATICS FROM ARDUINO.COM FOR EACH PART AND CITE ALL IMAGES. 
+2. Blink program shows the simplest thing you can do with an Arduino; it blinks the onboard LED. Analog Read Serial shows how to read an analog input from the board by using a potentiometer. When voltage goes through a potentiometer and then goes into an analog input on the Arduino board, the resistance that is produced by the potentiometer can be measured. The connection between Arduino and the computer allows the state of the potentiometer to be monitored. Digital Read Serial shows how to monitor the state of a switch once a serial connection is made between the computer and the Arduino. Analog In Out Serial shows how to read an analog input pin and use the result to set a pulse width modulation of an output pin to dim or brighten the LED. The values are then printed on the Arduino software on the computer.  
 3. Modified code snippets: 
--changing it to volts changed the display from 1032 to 0-5
--changing it to A1 instead of A0 
--changing the program to read A0 and A1- both numbers displayed are between 0-5, both numbers increased when the potentiometer was turned, 3.29 and 0.29 to 3.28 and 1.45
-INCLUDE IMAGES OF THE CODE AND MODIFIED CODE
+Part 1: changing it to volts changed the display from 1032 to 0-5
+Part 2: changing it to A1 instead of A0 
+Part 3: changing the program to read A0 and A1- both numbers displayed are between 0-5, both numbers increased when the potentiometer was turned, 3.29 and 0.29 to 3.28 and 1.45
 4. Modified Digital Logic- press and hold button and the LED turns on. This was completed by making 2 circuits with the Arduino and breadboard. 
 
 
